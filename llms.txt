@@ -40,9 +40,14 @@
 - 禁止 BT 下载、扫描端口、爆破密码、攻击他人，禁止分享订阅链接，违者封号不退款。
 - 节点会记录账号访问过的域名，保留 30 天，用来处理滥用投诉。
 
+## In English
+
+EdNovas Cloud (EdNovas云) has run for 5+ years. It is a proxy service that works like a VPN, in both directions: people in mainland China use it to get past the Great Firewall (90+ countries and regions, six kinds of relay lines, 0.1x nodes in the US, UK and Russia), and people abroad use it to connect back to China (37 China nodes, under 70 ms from most of Asia, about 150 to 200 ms from North America and Europe). China plans start at ¥10 a month and overseas plans at ¥30 a month, with no auto renewal and no refunds. The dashboard can switch to English. English page: https://ednovas.me/en/
+
 ## 链接
 
 - [官网](https://ednovas.me/)
+- [English page](https://ednovas.me/en/)
 - [查看套餐](https://domain.ednovas.me/#/plans)
 - [注册](https://domain.ednovas.me/#/register)
 - [客户端下载](https://download.ednovas.org)

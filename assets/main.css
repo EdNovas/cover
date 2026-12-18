@@ -147,7 +147,7 @@ h1,h2,h3,p,li,dd,summary,td{text-wrap:balance}
 @media (max-width:767px){
   .nav{width:100%;gap:8px}
   .nav-act{margin-left:auto}
-  .nav-login{display:none}
+  .nav-login,.nav-lang{display:none}
 }
 
 /* 布局 */
@@ -210,6 +210,8 @@ h1,h2,h3,p,li,dd,summary,td{text-wrap:balance}
 .pass-stub::before{content:"";position:absolute;left:0;top:16px;bottom:16px;border-left:1px dashed var(--line-2)}
 .pass-price{display:flex;align-items:baseline;gap:4px}
 .pass-stub .btn{width:100%}
+/* 英文按钮字更长，电脑上把票根加宽 */
+@media (min-width:768px){html[lang="en"] .pass{--stub:216px}}
 @media (max-width:767px){
   .pass{--stub:72px;grid-template-columns:1fr;
     -webkit-mask:radial-gradient(circle at 0 calc(100% - var(--stub)),#0000 8px,#000 8.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% calc(100% - var(--stub)),#0000 8px,#000 8.5px) right/51% 100% no-repeat;
@@ -238,6 +240,9 @@ h1,h2,h3,p,li,dd,summary,td{text-wrap:balance}
 .b-row .tiles:first-child .t{color:var(--t1);font-family:var(--font);font-weight:500}
 .t::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.7)}
 .b-note{margin-top:16px;color:var(--t3)}
+/* 英文版：第一列是文字地名，不用翻牌格 */
+.board[data-w="0,3,5"] .b-cols,.board[data-w="0,3,5"] .b-row{grid-template-columns:minmax(0,1fr) calc(var(--tw) * 3 + var(--tg) * 2) calc(var(--tw) * 5 + var(--tg) * 4)}
+.b-name{font-size:16px;line-height:24px;font-weight:500;color:var(--t1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:767px){
   .board{--tw:22px;--th:30px;padding:16px;border-radius:16px}
   .board-top{flex-wrap:wrap;gap:12px;margin-bottom:16px}
@@ -400,6 +405,13 @@ h1,h2,h3,p,li,dd,summary,td{text-wrap:balance}
 .foot-cols a{color:var(--t2);transition:color .3s var(--ease)}
 .foot-cols a:hover{color:var(--t1)}
 .foot-bottom{display:flex;justify-content:space-between;gap:16px;padding-top:24px}
+.foot-bottom a{color:var(--t2);transition:color .3s var(--ease)}
+.foot-bottom a:hover{color:var(--t1)}
+/* 英文版客服区没有群聊截图，联系方式占满一行 */
+.help-grid.solo{grid-template-columns:1fr}
+.help-grid.solo .contacts{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1023px){.help-grid.solo .contacts{grid-template-columns:1fr 1fr}}
+@media (max-width:767px){.help-grid.solo .contacts{grid-template-columns:1fr}}
 @media (max-width:767px){
   .footer{padding:48px 0 32px}
   .foot-main{grid-template-columns:1fr;gap:32px}

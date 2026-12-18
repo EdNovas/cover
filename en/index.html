@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EdNovas Cloud | A VPN that works in China, and back to China</title>
+<meta name="description" content="EdNovas Cloud has run for 5+ years. In mainland China, reach 90+ countries and regions through six kinds of relay lines. Abroad, connect back to China in under 70 ms from most of Asia. From ¥10 a month, no auto renewal.">
+<meta name="keywords" content="EdNovas, EdNovas Cloud, China VPN, VPN for China, proxy, Great Firewall, VPN to China, Chinese IP, Clash, V2Ray">
+<link rel="canonical" href="https://ednovas.me/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://ednovas.me/">
+<link rel="alternate" hreflang="en" href="https://ednovas.me/en/">
+<link rel="alternate" hreflang="x-default" href="https://ednovas.me/">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:site_name" content="EdNovas Cloud">
+<meta property="og:url" content="https://ednovas.me/en/">
+<meta property="og:title" content="EdNovas Cloud | Probably the best VPN for China">
+<meta property="og:description" content="Running for 5+ years. 90+ countries and regions out of China, under 70 ms back in from most of Asia. From ¥10 a month.">
+<meta property="og:image" content="https://ednovas.me/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EdNovas Cloud: probably the best VPN for China">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/main.css?v=4">
+<script data-cfasync="false">(function(d){var c=d.documentElement,z="";c.classList.add("js");try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}c.classList.add(/^(Asia\/(Shanghai|Chongqing|Chungking|Harbin|Urumqi|Kashgar)|PRC)$/.test(z)?"tz-cn":"tz-intl");setTimeout(function(){if(!c.classList.contains("ready"))c.classList.add("noanim")},3000)})(document)</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ednovas.me/#org","name":"EdNovas云","alternateName":["EdNovas","EdNovas Cloud"],"url":"https://ednovas.me/","logo":"https://ednovas.me/logo.png","sameAs":["https://t.me/ednovasyun1","https://t.me/ednovasyun","https://discord.gg/4Ewb74X3as"]},{"@type":"WebPage","@id":"https://ednovas.me/en/#page","url":"https://ednovas.me/en/","name":"EdNovas Cloud: a VPN that works in China, and back to China","inLanguage":"en","isPartOf":{"@id":"https://ednovas.me/#website"},"publisher":{"@id":"https://ednovas.me/#org"}},{"@type":"FAQPage","@id":"https://ednovas.me/en/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is this a VPN?","acceptedAnswer":{"@type":"Answer","text":"Close enough. Technically it is a proxy service, the kind Chinese users call a 机场 (“airport”). You import a subscription into our app and pick a node. Unlike a typical VPN it can split traffic by rules: Chinese sites go direct and everything else goes through the node, which is faster and uses less of your data."}},{"@type":"Question","name":"Which plan should I buy?","acceptedAnswer":{"@type":"Answer","text":"If you are in mainland China, buy a China plan (the ones with Chinese names). Anywhere else, buy an overseas plan (English names), which also includes the China nodes. China plans only work inside mainland China, and overseas plans only work outside it."}},{"@type":"Question","name":"What do 0.5x and 3x mean?","acceptedAnswer":{"@type":"Answer","text":"The number in front of a node name is how fast it uses up your data, not how fast it is. On a 0.5x node, 10 GB of use counts as 5 GB. On a 3x node it counts as 30 GB."}},{"@type":"Question","name":"Which devices are supported?","acceptedAnswer":{"@type":"Answer","text":"Our app runs on Windows, macOS, Linux, Android, iOS and HarmonyOS, and routers running OpenWrt work too. The download page has a guide for each. Up to 5 devices can be online at the same time."}},{"@type":"Question","name":"Is the dashboard in English?","acceptedAnswer":{"@type":"Answer","text":"Yes, it can switch to English. China plan names stay in Chinese, so match them by price with the table on this page."}},{"@type":"Question","name":"Can I get a refund?","acceptedAnswer":{"@type":"Answer","text":"No, so start with the ¥10 plan. If a payment did not go through or an order looks wrong, send your account email, the order number and a payment screenshot to support."}},{"@type":"Question","name":"Can I play games on Chinese servers from abroad?","acceptedAnswer":{"@type":"Answer","text":"From Asia, yes: Hong Kong, Taiwan, Singapore, Japan and Korea all reach China in under 70 ms. From North America and Europe it is about 150 to 200 ms, which is fine for casual games but not for competitive shooters. These numbers are from Dec 18 at noon Beijing time; evenings in China are slower."}},{"@type":"Question","name":"Do you keep logs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Nodes record which domains each account visits and keep that for 30 days, for handling abuse reports. Signing up only needs an email address."}},{"@type":"Question","name":"What gets an account banned?","acceptedAnswer":{"@type":"Answer","text":"BitTorrent, visiting cult websites, port scanning, password cracking, attacking others, and posting your subscription link in groups, channels, forums or code repositories. Banned accounts are not refunded."}},{"@type":"Question","name":"The site will not load. What now?","acceptedAnswer":{"@type":"Answer","text":"Turn off any proxy and try on mobile data in your phone's browser. If it still fails, ask @ednovas on Telegram for the current address."}}]}]}</script>
+<script>
+if (/(^|\.)ednovas\.me$/.test(location.hostname)) {
+  window.$crisp = []; window.CRISP_WEBSITE_ID = "6062421b-50f5-4dc7-a610-1722a9efc3c4";
+  (function () { var d = document, s = d.createElement("script"); s.src = "https://client.crisp.chat/l.js"; s.async = 1; d.getElementsByTagName("head")[0].appendChild(s); })();
+  (function (c, l, a, r, i, t, y) { c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) }; t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i; y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y); })(window, document, "clarity", "script", "lg9eq53kin");
+}
+</script>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-takeoff" viewBox="0 0 1024 1024"><path d="M704 864c0 17.7-14.3 32-32 32v0h-576c-17.7 0-32-14.3-32-32s14.3-32 32-32v0h576c17.7 0 32 14.3 32 32v0zM991.4 372.6c-1.8 9.2-7.3 16.9-14.9 21.5l-0.1 0.1-589.6 352c-23.2 13.8-51.2 22-81 22.1l-0 0c-42.3-0.1-80.7-16.6-109.2-43.5l0.1 0.1-0.5-0.5-144.1-141.1c-12.3-11.7-19.9-28.2-19.9-46.4 0-25.9 15.4-48.2 37.5-58.3l0.4-0.2 12-5.9c4.1-2.1 9-3.3 14.1-3.3 3.7 0 7.2 0.6 10.4 1.7l-0.2-0.1 113 38.2 80.7-48.8-87.3-84.8c-12.7-11.7-20.6-28.5-20.6-47.1 0-26.2 15.8-48.8 38.3-58.6l0.4-0.2 1.3-0.5 28.6-10.8c3.3-1.3 7.2-2 11.2-2s7.9 0.7 11.4 2.1l-0.2-0.1 215.8 79.3 206.3-123.1c23.3-14.1 51.4-22.4 81.5-22.4 49.8 0 94.2 22.8 123.4 58.6l0.2 0.3 0.5 0.6 74.6 95.6c4.2 5.4 6.7 12.2 6.7 19.7 0 2.1-0.2 4.1-0.6 6.1l0-0.2zM912.5 357.8l-52-66.7c-17.7-21.5-44.2-35.1-74-35.1-18 0-34.8 5-49.2 13.6l0.4-0.2-219.2 130.9c-4.7 2.8-10.4 4.5-16.4 4.5-4 0-7.8-0.7-11.3-2l0.2 0.1-219.1-80.6-16 6.1 0.8 0.8 117.4 114c6 5.8 9.7 14 9.7 22.9 0 11.5-6.1 21.7-15.3 27.3l-0.1 0.1-128.8 78c-4.7 2.9-10.4 4.6-16.5 4.6-3.7 0-7.2-0.6-10.5-1.8l0.2 0.1-114.7-38.7-0.8 0.4-1.5 0.7c0.2 0.1 0.4 0.3 0.5 0.5l0 0 144 141c17 16 40 25.9 65.3 25.9 17.8 0 34.5-4.9 48.8-13.4l-0.4 0.2z"/></symbol>
+<symbol id="i-landing" viewBox="0 0 1024 1024"><path d="M992 864c0 17.7-14.3 32-32 32v0h-576c-17.7 0-32-14.3-32-32s14.3-32 32-32v0h576c17.7 0 32 14.3 32 32v0zM887.4 766.8l-706.5-197.8c-67.9-19.6-116.7-81.1-116.8-154.1l-0-0v-222.9c-0-0-0-0-0-0 0-35.3 28.7-64 64-64 7.2 0 14.2 1.2 20.7 3.4l-0.5-0.1 21.9 7.3c9.3 3.2 16.6 10.3 19.9 19.3l0.1 0.2 42.4 117.5 119.5 34v-117.6c-0-0-0-0-0-0 0-35.3 28.7-64 64-64 7.2 0 14.2 1.2 20.7 3.4l-0.5-0.1 21.9 7.3c8.8 3 15.8 9.5 19.3 17.8l0.1 0.2 90 214.5 243.4 68c68 19.6 117 81.1 117.1 154.2l0 0v142.7c-0 17.7-14.3 32-32 32-3.1 0-6.1-0.4-8.9-1.2l0.2 0.1zM864 593.3c-0.1-43.8-29.5-80.8-69.6-92.4l-0.7-0.2-258.3-72c-9.5-2.7-17.1-9.5-20.8-18.2l-0.1-0.2-90.5-215.6-8-2.7v160c0 0 0 0 0 0 0 17.7-14.3 32-32 32-3.1 0-6.1-0.4-9-1.3l0.2 0.1-176-50.2c-10-2.9-17.8-10.3-21.2-19.8l-0.1-0.2-42.8-118.3-7.2-2.4v222.9c0.1 43.8 29.4 80.7 69.4 92.3l0.7 0.2 665.9 186.4z"/></symbol>
+<symbol id="i-plane" viewBox="0 0 1024 1024"><path d="M741.3 456.8l117.2-110.4c23.2-23.2 37.5-55.2 37.5-90.5 0-70.7-57.3-128-128-128-35.4 0-67.4 14.3-90.5 37.5v-0c0 0.2-0.4 0.4-0.7 0.7l-109.7 116.6-332-120.8c-3.3-1.2-7-1.9-10.9-1.9-8.8 0-16.8 3.6-22.6 9.4l-96 96c-5.8 5.8-9.4 13.8-9.4 22.6 0 11.1 5.6 20.8 14.1 26.5l0.1 0.1 255.6 170.4-59.3 59.1h-82.8c-8.8 0-16.8 3.6-22.6 9.4l0-0-96 96c-5.8 5.8-9.4 13.8-9.4 22.7 0 13.3 8.2 24.8 19.8 29.6l0.2 0.1 147.3 58.9 59 147.6c4.9 11.7 16.3 19.8 29.6 19.8 9.1 0 17.3-3.8 23.1-9.9l0-0 95.5-95.5c5.8-5.8 9.4-13.8 9.5-22.6l0-0v-82.8l59-59 170.4 255.6c5.8 8.6 15.6 14.2 26.6 14.2 8.8 0 16.8-3.6 22.6-9.4l96-96c5.8-5.8 9.4-13.8 9.4-22.6 0-3.9-0.7-7.7-2-11.2l0.1 0.2zM741 845.8l-170.4-255.5c-5.2-7.8-13.6-13.2-23.3-14.2l-0.1-0c-1.1 0-2.1 0-3.2 0-8.8 0-16.9 3.6-22.6 9.4l-0 0-96 96c-5.8 5.8-9.4 13.8-9.4 22.6l-0 0v82.8l-52.3 52.3-46-115c-3.3-8.1-9.6-14.4-17.5-17.6l-0.2-0.1-115-46 52.2-52.3h82.7c0 0 0 0 0 0 8.8 0 16.8-3.6 22.6-9.4l-0 0 96-96c5.8-5.8 9.4-13.8 9.4-22.6 0-11.1-5.6-20.8-14.2-26.6l-0.1-0.1-255.5-170.4 54-54 332.9 121c3.3 1.2 7.1 2 11 2 9.1 0 17.4-3.8 23.2-9.9l0-0 123.8-131.6c11.5-11.2 27.2-18.1 44.6-18.1 35.3 0 64 28.7 64 64 0 17.3-6.9 33.1-18.1 44.6l0-0-131.5 123.7c-6.1 5.8-10 14.1-10 23.2 0 4 0.7 7.8 2 11.3l-0.1-0.2 121 332.9z"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 1024 1024"><path d="M908.8 417.9c29.4-6.1 51.2-31.9 51.2-62.7l0-0v-99.2c0-35.3-28.7-64-64-64v0h-768c-35.3 0-64 28.7-64 64v0 99.2c0 30.8 21.8 56.5 50.8 62.6l0.4 0.1c44 9.4 76.5 47.9 76.5 94s-32.5 84.6-75.9 93.9l-0.6 0.1c-29.4 6.1-51.2 31.9-51.2 62.7 0 0 0 0.1 0 0.1l-0-0v99.2c0 35.3 28.7 64 64 64v0h768c35.3 0 64-28.7 64-64v0-99.2c-0-30.8-21.8-56.5-50.8-62.6l-0.4-0.1c-44-9.4-76.5-47.9-76.5-94s32.5-84.6 75.9-93.9l0.6-0.1zM128 668.8c73.6-15.4 128.1-79.7 128.1-156.8s-54.5-141.4-127-156.6l-1-0.2v-99.2h224v512h-224zM896 668.8v99.2h-480v-512h480v99.2c-73.6 15.4-128.1 79.7-128.1 156.8s54.5 141.4 127 156.6l1 0.2z"/></symbol>
+<symbol id="i-lounge" viewBox="0 0 1024 1024"><path d="M864 355.2v-67.2c0-88.4-71.6-160-160-160v0h-384c-88.4 0-160 71.6-160 160v0 67.2c-73.6 15.3-128.2 79.7-128.2 156.8s54.5 141.5 127.1 156.6l1 0.2v131.2c0 35.3 28.7 64 64 64v0h576c35.3 0 64-28.7 64-64v0-131.2c73.6-15.3 128.2-79.7 128.2-156.8s-54.5-141.5-127.1-156.6l-1-0.2zM320 192h384c53 0 96 43 96 96v0 67.2c-73.5 15.5-127.9 79.8-128 156.8l-0 0h-320c-0.1-77-54.5-141.3-127-156.6l-1-0.2v-67.2c0-53 43-96 96-96v0zM833.6 608h-1.6c-17.7 0-32 14.3-32 32v0 160h-576v-160c0-17.7-14.3-32-32-32v0h-1.6c-52.3-0.9-94.4-43.5-94.4-96 0-53 43-96 96-96 53 0 96 43 96 96l0 0v160c0 17.7 14.3 32 32 32s32-14.3 32-32v0-96h320v96c0 17.7 14.3 32 32 32s32-14.3 32-32v0-160c0-53 43-96 96-96 53 0 96 43 96 96 0 52.5-42.1 95.1-94.4 96l-0.1 0z"/></symbol>
+<symbol id="i-help" viewBox="0 0 1024 1024"><path d="M864 320h-128v-128c0-35.3-28.7-64-64-64v0h-512c-35.3 0-64 28.7-64 64v0 512c0.1 17.6 14.4 31.9 32 31.9 7.6 0 14.6-2.6 20.1-7.1l-0.1 0 140-112.9v120c0 35.3 28.7 64 64 64v0h374.4l149.6 120.9c5.4 4.4 12.4 7.1 20 7.1l0 0c17.7 0 32-14.3 32-32v0-512c0-35.3-28.7-64-64-64v0zM266.2 551.1l-106.2 85.9v-445h512v352h-385.7c-7.7 0-14.7 2.7-20.2 7.2l0.1-0zM864 829l-106.2-85.9c-5.4-4.4-12.4-7.1-20-7.1l-0-0h-385.8v-128h320c35.3 0 64-28.7 64-64v0-160h128z"/></symbol>
+<symbol id="i-faq" viewBox="0 0 1024 1024"><path d="M560 720c0 26.5-21.5 48-48 48s-48-21.5-48-48c0-26.5 21.5-48 48-48v0c26.5 0 48 21.5 48 48v0zM512 288c-88.2 0-160 64.6-160 144v16c0 17.7 14.3 32 32 32s32-14.3 32-32v0-16c0-44 43.1-80 96-80s96 36 96 80-43.1 80-96 80c-17.7 0-32 14.3-32 32v0 32c0 17.7 14.3 32 32 32s32-14.3 32-32v0-2.9c73-13.4 128-71.6 128-141.1 0-79.4-71.8-144-160-144zM928 512c0 229.8-186.2 416-416 416s-416-186.2-416-416c0-229.8 186.2-416 416-416v0c229.7 0.2 415.8 186.3 416 416l0 0zM864 512c0-194.4-157.6-352-352-352s-352 157.6-352 352c0 194.4 157.6 352 352 352v0c194.3-0.2 351.8-157.7 352-352l0-0z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 1024 1024"><path d="M886.6 534.6l-288 288c-5.8 5.8-13.8 9.4-22.6 9.4-17.7 0-32-14.3-32-32 0-8.8 3.6-16.8 9.4-22.6l233.4-233.4h-626.8c-17.7 0-32-14.3-32-32s14.3-32 32-32v0h626.8l-233.4-233.4c-5.8-5.8-9.4-13.8-9.4-22.6 0-17.7 14.3-32 32-32 8.8 0 16.8 3.6 22.6 9.4l-0-0 288 288c5.8 5.8 9.4 13.8 9.4 22.6s-3.6 16.8-9.4 22.6l-0 0z"/></symbol>
+<symbol id="i-out" viewBox="0 0 1024 1024"><path d="M800 256v416c0 17.7-14.3 32-32 32s-32-14.3-32-32v0-338.8l-457.4 457.4c-5.8 5.8-13.8 9.4-22.6 9.4-17.7 0-32-14.3-32-32 0-8.8 3.6-16.8 9.4-22.6l-0 0 457.4-457.4h-338.8c-17.7 0-32-14.3-32-32s14.3-32 32-32v0h416c17.7 0 32 14.3 32 32v0z"/></symbol>
+<symbol id="i-caret" viewBox="0 0 1024 1024"><path d="M854.6 406.6l-320 320c-5.8 5.8-13.8 9.4-22.6 9.4s-16.8-3.6-22.6-9.4l-0-0-320-320c-5.8-5.8-9.4-13.8-9.4-22.6 0-17.7 14.3-32 32-32 8.8 0 16.8 3.6 22.6 9.4l297.4 297.4 297.4-297.4c5.8-5.8 13.8-9.4 22.6-9.4 17.7 0 32 14.3 32 32 0 8.8-3.6 16.8-9.4 22.6l0-0z"/></symbol>
+<symbol id="i-tg" viewBox="0 0 1024 1024"><path d="M947.5 104.8c-6.3-5.4-14.5-8.8-23.5-8.8-4.7 0-9.2 0.9-13.4 2.6l0.2-0.1-810.6 317.2c-21.4 8.5-36.3 29-36.3 53 0 27.6 19.6 50.5 45.6 55.8l0.4 0.1 210 41.2v234.2c-0 0.1-0 0.1-0 0.2 0 26.6 16.4 49.5 39.6 59l0.4 0.2c7.1 3 15.4 4.7 24.1 4.7 18.1 0 34.4-7.5 46-19.6l0-0 101.3-105 160.7 140.6c11.1 9.9 25.9 16 42 16l0 0c7.2-0 14-1.2 20.5-3.3l-0.5 0.1c21.4-6.9 37.6-24.4 42.6-46.1l0.1-0.4 162.4-706.3c0.6-2.4 0.9-5.2 0.9-8 0-10.9-4.8-20.6-12.4-27.2l-0-0zM703 248.8l-358.4 256.6-198.4-38.9zM384 800v-189.9l99.2 87zM734.1 832l-330.7-290 476-341.2z"/></symbol>
+<symbol id="i-dc" viewBox="0 0 1024 1024"><path d="M416 560c0 26.5-21.5 48-48 48s-48-21.5-48-48c0-26.5 21.5-48 48-48v0c26.5 0 48 21.5 48 48v0zM656 512c-26.5 0-48 21.5-48 48s21.5 48 48 48c26.5 0 48-21.5 48-48v0c0-26.5-21.5-48-48-48v0zM953.8 771.6l-268 118.8c-7.7 3.5-16.8 5.6-26.3 5.6-27.6 0-51.1-17.2-60.4-41.5l-0.1-0.4-32.4-88q-26.9 1.8-54.5 1.8t-54.5-1.8l-32.4 88c-9.5 24.7-33 42-60.6 42-9.5 0-18.5-2-26.7-5.7l0.4 0.2-268-118.8c-22.7-10.1-38.2-32.4-38.2-58.4 0-5.6 0.7-11 2.1-16.1l-0.1 0.4 118-465.6c6.5-24.6 26.6-43.2 51.6-47.4l0.4-0.1 144.2-23.7c3.1-0.5 6.7-0.8 10.3-0.8 30 0 55.2 20.3 62.6 47.9l0.1 0.5 13 51.4q38.1-3.7 77.7-3.7t77.6 3.7l13-51.4c7.6-28 32.8-48.3 62.7-48.3 3.6 0 7.2 0.3 10.7 0.9l-0.4-0.1 144.3 23.7c25.4 4.2 45.5 22.8 51.9 47l0.1 0.4 118.1 465.5c1.2 4.7 2 10.1 2 15.7 0 26-15.6 48.3-37.9 58.3l-0.4 0.2zM928 713.1l-118.1-465.1s0 0-0.3 0l-144.2-24c-0.1-0.1-0.2-0.1-0.3-0.1s-0.2 0-0.3 0.1l0-0-11.3 44.6c20 3.8 40 8.2 59.3 13.7 14 3.6 24.1 16.1 24.1 31 0 17.7-14.3 32-32 32-0.3 0-0.5-0-0.8-0l0 0c-3.1-0-6.1-0.4-8.9-1.3l0.2 0.1c-54.1-15.3-116.2-24-180.4-24-1 0-2.1 0-3.1 0l0.2-0c-0.9-0-2-0-3.1-0-64.1 0-126.2 8.8-185.1 25.2l4.8-1.2c-2.8 0.9-6.1 1.4-9.5 1.4-17.7 0-32-14.3-32-32 0-14.9 10.2-27.4 23.9-31l0.2-0c19.3-5.4 39.1-9.9 59.3-13.7l-11.3-44.7s0 0-0.5 0v0l-144.4 23.7c-0.1-0-0.1-0-0.2-0s-0.1 0-0.2 0l0-0-118.1 465.6 268 118.7c0.1 0.1 0.3 0.1 0.4 0.1s0.3-0 0.4-0.1l-0 0 27.1-73.1c-31.7-4.9-58.9-10.9-85.4-18.5l4.9 1.2c-13-4.3-22.3-16.3-22.3-30.5 0-17.7 14.3-32 32-32 2.6 0 5.2 0.3 7.7 0.9l-0.2-0c54 15.2 116 24 180.1 24 1.2 0 2.3-0 3.5-0l-0.2 0c1 0 2.1 0 3.3 0 64.1 0 126.1-8.8 184.9-25.2l-4.8 1.1c2.6-0.8 5.6-1.2 8.6-1.2 17.7 0 32 14.3 32 32 0 14.6-9.8 26.9-23.1 30.8l-0.2 0.1c-21.7 6.4-48.9 12.4-76.7 16.7l-3.9 0.5 27 73.1c0.1 0.1 0.3 0.1 0.4 0.1s0.3-0 0.4-0.1l-0 0z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 1024 1024"><path d="M896 192h-768c-17.7 0-32 14.3-32 32v0 544c0 35.3 28.7 64 64 64v0h704c35.3 0 64-28.7 64-64v0-544c0-17.7-14.3-32-32-32v0zM813.7 256l-301.7 276.6-301.7-276.6zM864 768h-704v-471.2l330.4 302.8c5.7 5.2 13.3 8.4 21.6 8.4s16-3.2 21.7-8.4l-0 0 330.4-302.8v471.2z"/></symbol>
+<symbol id="i-game" viewBox="0 0 1024 1024"><path d="M704 448h-96c-17.7 0-32-14.3-32-32s14.3-32 32-32v0h96c17.7 0 32 14.3 32 32s-14.3 32-32 32v0zM416 384h-32v-32c0-17.7-14.3-32-32-32s-32 14.3-32 32v0 32h-32c-17.7 0-32 14.3-32 32s14.3 32 32 32v0h32v32c0 17.7 14.3 32 32 32s32-14.3 32-32v0-32h32c17.7 0 32-14.3 32-32s-14.3-32-32-32v0zM965.9 802.6c-26.4 37.3-69.4 61.4-118 61.4-39.8 0-75.7-16.1-101.8-42.2l0 0c-0.5-0.5-1-1-1.4-1.5l-158.8-180.4h-148l-160.1 181.8c-26.1 26-62.1 42.1-101.8 42.2l-0 0c-79.5-0-143.9-64.5-143.9-144 0-8.8 0.8-17.5 2.3-25.9l-0.1 0.9c-0-0.1-0-0.2-0-0.3s0-0.2 0-0.3l-0 0 65.5-336.4c20.4-113.2 118.2-198 235.8-198.1l352.4-0c117.3 0.2 214.8 84.3 235.8 195.5l0.2 1.5c0 0.2 0 0.5 0 0.7l65.5 336.7c0 0.1 0 0.2 0 0.3s-0 0.2-0 0.3l0-0c1.5 7.7 2.3 16.6 2.3 25.6 0 30.7-9.7 59.2-26.2 82.5l0.3-0.4zM688 576c97.2 0 176-78.8 176-176s-78.8-176-176-176v0h-352.4c-86.3 0.1-158 62.4-172.7 144.4l-0.2 1.1v0.5l-65.5 336.4c-0.8 4.1-1.2 8.9-1.2 13.7 0 44.2 35.8 80 80 80 21.8 0 41.6-8.7 56-22.9l-0 0 167.7-190.4c5.9-6.7 14.5-10.8 24-10.8l0-0zM926.8 706.4l-35-180c-43 68.6-118.2 113.6-203.8 113.6l-16.8 0 120.8 137.2c14.5 14.1 34.2 22.8 56 22.8 4.9 0 9.7-0.4 14.3-1.3l-0.5 0.1c37.8-6.9 66.1-39.5 66.1-78.8 0-4.8-0.4-9.6-1.2-14.1l0.1 0.5z"/></symbol>
+<symbol id="i-ai" viewBox="0 0 1024 1024"><path d="M800 192h-256v-128c0-17.7-14.3-32-32-32s-32 14.3-32 32v0 128h-256c-70.7 0-128 57.3-128 128v0 448c0 70.7 57.3 128 128 128v0h576c70.7 0 128-57.3 128-128v0-448c0-70.7-57.3-128-128-128v0zM864 768c0 35.3-28.7 64-64 64v0h-576c-35.3 0-64-28.7-64-64v0-448c0-35.3 28.7-64 64-64v0h576c35.3 0 64 28.7 64 64v0zM656 544h-288c-61.9 0-112 50.1-112 112s50.1 112 112 112v0h288c61.9 0 112-50.1 112-112s-50.1-112-112-112v0zM544 608v96h-64v-96zM320 656c0-26.5 21.5-48 48-48v0h48v96h-48c-26.5 0-48-21.5-48-48v0zM656 704h-48v-96h48c26.5 0 48 21.5 48 48s-21.5 48-48 48v0zM288 432c0-26.5 21.5-48 48-48s48 21.5 48 48c0 26.5-21.5 48-48 48v0c-26.5 0-48-21.5-48-48v0zM640 432c0-26.5 21.5-48 48-48s48 21.5 48 48c0 26.5-21.5 48-48 48v0c-26.5 0-48-21.5-48-48v0z"/></symbol>
+<symbol id="i-film" viewBox="0 0 1024 1024"><path d="M864 416h-455.6l431.6-114c13.8-3.7 23.8-16.2 23.8-30.9 0-3-0.4-5.9-1.2-8.6l0.1 0.2-32.6-120c-7.7-27.1-32.3-46.6-61.4-46.6-5.8 0-11.4 0.8-16.7 2.2l0.4-0.1-609.2 160.8c-16.7 4.4-30.4 15.1-38.6 29.3l-0.2 0.3c-5.3 9-8.5 19.8-8.5 31.3 0 5.9 0.8 11.7 2.4 17.1l-0.1-0.4 29.8 109.7c0 0.6 0 1.2 0 1.8v352c0 35.3 28.7 64 64 64v0h640c35.3 0 64-28.7 64-64v0-352c0-17.7-14.3-32-32-32v0zM768.6 160l24 88.3-90.5 24-112.5-65zM501.9 230.4l112.5 65-147.8 39-112.5-64.9zM184.3 408.9l-24-88.3 106-28 112.5 65zM832 800h-640v-320h640v320z"/></symbol>
+<symbol id="i-tv" viewBox="0 0 1024 1024"><path d="M864 256h-274.8l137.4-137.4c5.8-5.8 9.4-13.8 9.4-22.6 0-17.7-14.3-32-32-32-8.8 0-16.8 3.6-22.6 9.4h0l-169.4 169.4-169.4-169.4c-5.8-5.8-13.8-9.4-22.6-9.4-17.7 0-32 14.3-32 32 0 8.8 3.6 16.8 9.4 22.6v0l137.4 137.4h-274.8c-35.3 0-64 28.7-64 64v0 480c0 35.3 28.7 64 64 64v0h704c35.3 0 64-28.7 64-64v0-480c0-35.3-28.7-64-64-64v0zM160 320h416v480h-416zM864 800h-224v-480h224v480zM800 464c0 26.5-21.5 48-48 48s-48-21.5-48-48c0-26.5 21.5-48 48-48v0c26.5 0 48 21.5 48 48v0zM800 656c0 26.5-21.5 48-48 48s-48-21.5-48-48c0-26.5 21.5-48 48-48v0c26.5 0 48 21.5 48 48v0z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 1024 1024"><path d="M863.2 472.7c-2.5-10.5-10-18.9-19.8-22.6l-0.2-0.1-230.4-86.4 58.6-293.3c0.4-1.8 0.6-4 0.6-6.1 0-17.7-14.3-32-32-32-9.2 0-17.5 3.9-23.3 10.1l-0 0-448 480c-5.4 5.7-8.8 13.5-8.8 22 0 13.6 8.5 25.3 20.6 29.9l0.2 0.1 230.5 86.4-58.5 293c-0.4 1.8-0.6 4-0.6 6.1 0 17.7 14.3 32 32 32 9.2 0 17.5-3.9 23.3-10.1l0-0 448-480c5.3-5.7 8.6-13.4 8.6-21.8 0-2.6-0.3-5.1-0.9-7.4l0 0.2zM437.5 856l41.9-209.5c0.4-1.9 0.6-4.1 0.6-6.3 0-13.6-8.5-25.2-20.4-29.8l-0.2-0.1-211.4-79.4 338.5-362.6-41.8 209.5c-0.4 1.9-0.6 4.1-0.6 6.3 0 13.6 8.5 25.2 20.4 29.8l0.2 0.1 211.2 79.2z"/></symbol>
+<symbol id="i-map" viewBox="0 0 1024 1024"><path d="M915.7 198.8c-5.4-4.2-12.2-6.8-19.7-6.8-2.8 0-5.4 0.3-8 1l0.2-0-244.5 61.1-245.4-122.7c-4.2-2.1-9.1-3.4-14.3-3.4-2.8 0-5.5 0.4-8 1l0.2-0-256 64c-14 3.6-24.2 16.1-24.2 31l-0 0v576c0 17.7 14.3 32 32 32 2.8 0 5.4-0.3 8-1l-0.2 0 244.5-61.1 245.4 122.7c4.2 2.1 9.1 3.3 14.3 3.4l0 0c2.8-0 5.4-0.4 8-1l-0.2 0 256-64c14-3.6 24.2-16.1 24.2-31l0-0v-576c0-0 0-0 0-0 0-10.2-4.8-19.3-12.3-25.2l-0.1-0.1zM416 211.8l192 96v504.5l-192-96zM160 249l192-48v510l-192 48zM864 775l-192 48v-510l192-48z"/></symbol>
+<symbol id="i-grad" viewBox="0 0 1024 1024"><path d="M1007 355.8l-480-256c-4.4-2.4-9.5-3.8-15-3.8s-10.7 1.4-15.2 3.8l0.2-0.1-480 256c-10.2 5.5-16.9 16.1-16.9 28.2s6.8 22.7 16.8 28.2l0.2 0.1 111 59.2v193.7c-0 0-0 0.1-0 0.1 0 16.3 6.2 31.3 16.3 42.5l-0.1-0.1c52.4 58.4 169.8 156.2 367.8 156.2 1.3 0 2.8 0 4.3 0 67.5 0 132-12.9 191.2-36.3l-3.5 1.2v131c0 17.7 14.3 32 32 32s32-14.3 32-32v0-162c43-25.1 79.8-55.1 111.4-89.9l0.3-0.4c10.1-11.2 16.2-26.1 16.2-42.5 0-0-0-0.1-0-0.1l0 0v-193.7l111-59.2c10.2-5.5 16.9-16.1 16.9-28.2s-6.8-22.7-16.8-28.2l-0.2-0.1zM512 800c-173.1 0-274.9-84.6-320-134.8v-159.6l305 162.6c4.4 2.4 9.5 3.8 15 3.8s10.7-1.4 15.2-3.8l-0.2 0.1 177-94.4v185.4c-50.4 23.5-113.9 40.8-192 40.8zM832 665c-19.1 21.1-40 39.8-62.8 56.2l-1.2 0.8v-182.3l64-34.1zM752 475.8l-0.9-0.5-224-119.5c-4.2-2.2-9.2-3.5-14.6-3.5-17.7 0-32 14.3-32 32 0 12 6.6 22.4 16.3 27.9l0.2 0.1 187 99.8-172 91.7-412-219.7 412-219.7 412 219.7z"/></symbol>
+<symbol id="i-tag" viewBox="0 0 1024 1024"><path d="M973.2 544l-397.2-397.2c-11.5-11.6-27.4-18.8-45-18.8-0.1 0-0.1 0-0.2 0l0-0h-370.8c-17.7 0-32 14.3-32 32v0 370.8c-0 0.1-0 0.1-0 0.2 0 17.6 7.2 33.5 18.8 45l0 0 397.2 397.2c11.6 11.6 27.6 18.8 45.3 18.8s33.7-7.2 45.3-18.8l338.7-338.7c11.6-11.6 18.8-27.6 18.8-45.3s-7.2-33.7-18.8-45.3l-0-0zM589.2 928l-397.2-397.2v-338.8h338.8l397.2 397.2zM384 336c0 26.5-21.5 48-48 48s-48-21.5-48-48c0-26.5 21.5-48 48-48v0c26.5 0 48 21.5 48 48v0z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 1024 1024"><path d="M560 512c0 26.5-21.5 48-48 48s-48-21.5-48-48c0-26.5 21.5-48 48-48v0c26.5 0 48 21.5 48 48v0zM336 464c-26.5 0-48 21.5-48 48s21.5 48 48 48c26.5 0 48-21.5 48-48v0c0-26.5-21.5-48-48-48v0zM688 464c-26.5 0-48 21.5-48 48s21.5 48 48 48c26.5 0 48-21.5 48-48v0c0-26.5-21.5-48-48-48v0zM928 512c0 0 0 0.1 0 0.1 0 229.8-186.2 416-416 416-71.6 0-138.9-18.1-197.7-49.9l2.2 1.1-136.2 45.4c-6 2.1-13 3.3-20.2 3.3-35.3 0-64-28.7-64-64 0-7.2 1.2-14.2 3.4-20.7l-0.1 0.5 45.4-136.2c-30.7-56.6-48.7-123.9-48.7-195.3 0-229.8 186.2-416 416-416 229.7 0 415.9 186.2 416 415.8l0 0zM864 512c-0.1-194.4-157.6-351.9-352-351.9-194.4 0-352 157.6-352 352 0 64.9 17.5 125.6 48.1 177.8l-0.9-1.7c2.7 4.6 4.3 10.1 4.3 16 0 3.6-0.6 7.1-1.7 10.4l0.1-0.2-49.9 149.6 149.6-49.9c3-1.1 6.5-1.7 10.1-1.7l0-0c5.9 0 11.4 1.6 16.1 4.4l-0.1-0.1c50.6 29.7 111.4 47.3 176.3 47.3 194.4 0 352-157.6 352-352 0-0-0-0.1-0-0.1l0 0z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 1024 1024"><path d="M512 96c-229.8 0-416 186.2-416 416s186.2 416 416 416c229.8 0 416-186.2 416-416v0c-0.2-229.7-186.3-415.8-416-416l-0-0zM512 160c0.1-0 0.2-0 0.4-0 71.3 0 137.6 21.3 192.9 57.9l-1.3-0.8v78.9l-88.7 103-125.9 17-1.2-0.9-78.7-51.4c-10.3-7.3-23-11.7-36.9-11.7-22.1 0-41.5 11.2-53 28.2l-0.1 0.2-83.8 125.2c-6.7 9.9-10.7 22.1-10.8 35.2l-0 0-0.9 144.9-13.1 8.6c-32-52-50.9-115-50.9-182.4 0-194.4 157.6-352 352-352l0 0zM249.2 745.9l10.1-6.6c17.4-11.6 28.7-31 28.8-53.1l0-0 0.8-144.9 83.8-125.2c0.4 0.3 0.8 0.6 1.2 0.8l0.1 0 78.7 51.5c10.2 7.3 23 11.7 36.8 11.7 3 0 6-0.2 9-0.6l-0.3 0 126-17.1c16.1-2.2 30-10.1 39.9-21.6l0.1-0.1 88.7-103c9.5-11.1 15.3-25.6 15.3-41.5 0-0-0-0.1-0-0.1l0 0v-25.3c59.5 62.8 96 147.9 96 241.4 0 38.6-6.2 75.7-17.7 110.4l0.7-2.5-64.6-59c-11.4-10.4-26.6-16.9-43.3-16.9-8.8 0-17.2 1.8-24.9 5l0.4-0.2-121.8 50.6c-20.5 8.7-35.3 27.2-38.7 49.4l-0 0.4-9.6 64.8c-0.4 2.8-0.7 6-0.7 9.3 0 29.6 20.1 54.5 47.3 61.8l0.4 0.1 85.8 22.6 9.4 9.5c-50.2 29.3-110.6 46.6-174.9 46.6-104.4 0-198.2-45.5-262.6-117.9l-0.3-0.4zM740 780l-17.2-17.2c-7.8-7.8-17.6-13.6-28.6-16.6l-0.4-0.1-85.8-22.6 9.6-64.8 121.8-50.6 80.6 73.9c-21.3 38.2-48 70.7-79.5 97.7l-0.5 0.4z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 1024 1024"><path d="M215.7 138.5c-5.9-6.6-14.4-10.8-23.9-10.8-17.7 0-32 14.3-32 32 0 8.4 3.3 16.1 8.6 21.8l-0-0 77 84.7c-145.3 89.2-207.8 226.6-210.5 232.8-1.7 3.8-2.8 8.3-2.8 13s1 9.2 2.8 13.2l-0.1-0.2c1.4 3.2 35.3 78.3 110.6 153.6 100.4 100.3 227.1 153.4 366.6 153.4 0.9 0 1.9 0 2.9 0 74.3 0 144.9-16 208.6-44.6l-3.2 1.3 88 96.8c5.9 6.6 14.4 10.8 23.9 10.8 17.7 0 32-14.3 32-32 0-8.4-3.3-16.1-8.6-21.8l0 0zM405 441.8l166.7 183.4c-17.3 9.3-37.8 14.7-59.6 14.7-70.7 0-128-57.3-128-128 0-26.1 7.8-50.4 21.2-70.6l-0.3 0.5zM512 768c-123.1 0-230.7-44.8-319.7-133-35.7-35.5-66.4-75.9-90.9-120.3l-1.4-2.7c18.8-35.2 78.6-133.6 189.4-197.5l72 79c-25.4 32.2-40.7 73.4-40.7 118.2 0 106 86 192 192 192 38.4 0 74.1-11.2 104.1-30.6l-0.8 0.5 58.9 64.8c-47.6 18.8-102.8 29.7-160.5 29.7-0.9 0-1.7-0-2.6-0l0.1 0zM536 386.3c-14.9-2.9-26-15.9-26-31.4 0-17.7 14.3-32 32-32 2.1 0 4.2 0.2 6.2 0.6l-0.2-0c83.3 16.6 146.6 85.1 155 169.8l0.1 0.8c0.1 0.9 0.1 1.9 0.1 3 0 16.6-12.7 30.3-28.9 31.9l-0.1 0c-0.4 0-1 0-1.5 0s-1.1-0-1.6-0l0.1 0c-0 0-0.1 0-0.1 0-16.6 0-30.3-12.7-31.9-28.9l-0-0.1c-5.7-56.8-47.8-102.4-102.4-113.3l-0.8-0.1zM989.1 525c-1.7 3.8-42.2 93.5-133.4 175.2-5.7 5.3-13.3 8.5-21.7 8.5-17.7 0-32-14.3-32-32 0-9.6 4.3-18.3 11-24.1l0-0c44.1-39.7 81.1-86.1 109.8-137.8l1.4-2.7c-26-47.1-56.7-87.6-92.4-123l-0-0c-89-88.2-196.6-132.9-319.7-132.9-0.2-0-0.4-0-0.6-0-27.1 0-53.8 2.3-79.7 6.7l2.8-0.4c-1.7 0.3-3.6 0.5-5.6 0.5-17.7 0-32-14.3-32-32 0-15.9 11.6-29.1 26.8-31.6l0.2-0c26.3-4.6 56.5-7.2 87.3-7.2 0.2 0 0.5 0 0.7 0l-0-0c139.5 0 266.3 53 366.6 153.4 75.3 75.3 109.2 150.5 110.6 153.6 1.7 3.8 2.8 8.3 2.8 13s-1 9.2-2.8 13.2l0.1-0.2z"/></symbol>
+<symbol id="i-gift" viewBox="0 0 1024 1024"><path d="M864 288h-140.3c1.6-1.3 3.2-2.6 4.7-4 23.8-21.2 38.9-51.6 39.6-85.6l0-0.1c0-1.1 0.1-2.5 0.1-3.9 0-72.1-58.4-130.5-130.5-130.5-1.3 0-2.7 0-4 0.1l0.2-0c-34.1 0.8-64.6 15.9-85.7 39.5l-0.1 0.1c-14.4 16.6-26.5 35.7-35.5 56.5l-0.5 1.4c-9.5-22.2-21.6-41.3-36.2-58.2l0.2 0.3c-21.2-23.8-51.6-38.9-85.6-39.6l-0.1-0c-1.1-0-2.5-0.1-3.8-0.1-72.1 0-130.5 58.4-130.5 130.5 0 1.4 0 2.7 0.1 4.1l-0-0.2c0.8 34.1 15.9 64.5 39.5 85.6l0.1 0.1c1.5 1.3 3.1 2.6 4.7 4h-140.3c-35.3 0-64 28.7-64 64v0 128c0 35.3 28.7 64 64 64v0 256c0 35.3 28.7 64 64 64v0h576c35.3 0 64-28.7 64-64v0-256c35.3 0 64-28.7 64-64v0-128c0-35.3-28.7-64-64-64v0zM596 146c9.9-10.9 24.1-17.8 40-18l0-0h2c36.5 0.2 66.1 29.9 66.1 66.5 0 0.6-0 1.3-0 1.9l0-0.1c-0.2 15.9-7.1 30.1-18 40l-0 0c-38 33.6-101 45.4-140 49.6 4.8-42.4 18-103.9 50-139.9zM339.6 147.5c12-12 28.5-19.4 46.7-19.5l0-0h2c15.9 0.2 30.1 7.1 40 18l0 0c33.6 37.9 45.4 100.8 49.6 139.7-38.9-4-101.8-16-139.7-49.6-10.9-9.9-17.8-24.1-18-40l-0-0c-0-0.5-0-1.2-0-1.8 0-18.3 7.4-34.8 19.3-46.8l-0 0zM160 352h320v128h-320zM224 544h256v256h-256zM800 800h-256v-256h256zM864 480h-320v-128h320v128z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 1024 1024"><path d="M832 160h-640c-35.3 0-64 28.7-64 64v0 235.1c0 358.4 303.3 477.4 364 497.6 6 2.1 12.8 3.3 20 3.3s14-1.2 20.4-3.4l-0.4 0.1c60.8-20.2 364-139.1 364-497.6v-235.1c0-35.3-28.7-64-64-64v0zM832 459.2c0 313.7-265.4 418.5-320 436.7-54.1-18-320-122.8-320-436.7v-235.2h640zM329.4 566.6c-5.8-5.8-9.4-13.8-9.4-22.6 0-17.7 14.3-32 32-32 8.8 0 16.8 3.6 22.6 9.4l73.4 73.4 201.4-201.4c5.8-5.8 13.8-9.4 22.6-9.4 17.7 0 32 14.3 32 32 0 8.8-3.6 16.8-9.4 22.6l-224 224c-5.8 5.8-13.8 9.4-22.6 9.4s-16.8-3.6-22.6-9.4l-0-0z"/></symbol>
+<symbol id="i-logo" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#FFCC00"/><path d="M8 6.5h8.5v2.25h-6v2.1h5.25v2.25H10.5v2.15h6v2.25H8z" fill="#000"/></symbol>
+</defs>
+</svg>
+
+<div class="nav-wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="EdNovas Cloud home">
+      <svg class="logo" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="title-3">EdNovas Cloud</span>
+    </a>
+    <div class="nav-links body-5">
+      <a href="#out">Out</a>
+      <a href="#back">Back</a>
+      <a href="#pricing">Plans</a>
+      <a href="#perks">Perks</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-act">
+      <a class="btn btn-quiet button-sm nav-lang" href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
+      <a class="btn btn-quiet button-sm nav-login" href="https://domain.ednovas.me/#/login" target="_blank" rel="noopener">Log in</a>
+      <a class="btn btn-sign button-sm" href="https://domain.ednovas.me/#/register" target="_blank" rel="noopener">Sign up</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </nav>
+</div>
+<div class="mnav" id="mnav">
+  <a class="heading-5" href="#out" style="--i:0">Out of China</a>
+  <a class="heading-5" href="#back" style="--i:1">Back to China</a>
+  <a class="heading-5" href="#pricing" style="--i:2">Plans</a>
+  <a class="heading-5" href="#perks" style="--i:3">Perks</a>
+  <a class="heading-5" href="#faq" style="--i:4">FAQ</a>
+  <a class="heading-5" href="/" hreflang="zh-CN" lang="zh-CN" style="--i:5">中文</a>
+  <div class="mnav-act" style="--i:6">
+    <a class="btn btn-ghost button-md" href="https://domain.ednovas.me/#/login" target="_blank" rel="noopener">Log in</a>
+    <a class="btn btn-sign button-md" href="https://domain.ednovas.me/#/register" target="_blank" rel="noopener">Sign up</a>
+  </div>
+</div>
+
+<main id="main">
+  <header class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="heading-1 hero-title"><span class="ln">Probably the best</span><span class="ln">VPN for China</span></h1>
+        <p class="hero-sub title-2 muted"><span class="ln def">Use it in China to get past the Great Firewall, or abroad to connect back to China.</span><span class="ln">90+ countries and regions out. Under 70 ms back in from most of Asia.</span></p>
+
+        <div class="passes">
+          <article class="pass pass-out">
+            <div class="pass-main">
+              <p class="pass-kicker caption-3"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-takeoff"/></svg>Out of China · you are in mainland China</p>
+              <div class="pass-route">
+                <p><span class="caption-5 faint">From</span><span class="heading-6">China</span></p>
+                <span class="pass-path" aria-hidden="true"><svg class="ic ic-md" aria-hidden="true"><use href="#i-plane"/></svg></span>
+                <p><span class="caption-5 faint">To</span><span class="heading-6">The world</span></p>
+              </div>
+              <ul class="pass-meta caption-2 muted"><li>Six kinds of relay lines</li><li>0.1x nodes</li><li>ChatGPT and Netflix work</li></ul>
+            </div>
+            <div class="pass-stub">
+              <p class="pass-price"><span class="mono heading-4">¥10</span><span class="caption-5 muted">a month, from</span></p>
+              <a class="btn btn-sign button-sm" href="https://domain.ednovas.me/#/plans?cat=out" target="_blank" rel="noopener">China plans<svg class="ic ic-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="pass pass-back">
+            <div class="pass-main">
+              <p class="pass-kicker caption-3"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-landing"/></svg>Back to China · you are abroad</p>
+              <div class="pass-route">
+                <p><span class="caption-5 faint">From</span><span class="heading-6">Abroad</span></p>
+                <span class="pass-path" aria-hidden="true"><svg class="ic ic-md" aria-hidden="true"><use href="#i-plane"/></svg></span>
+                <p><span class="caption-5 faint">To</span><span class="heading-6">China</span></p>
+              </div>
+              <ul class="pass-meta caption-2 muted"><li>37 China nodes</li><li>Under 70 ms in Asia</li><li>Global nodes too</li></ul>
+            </div>
+            <div class="pass-stub">
+              <p class="pass-price"><span class="mono heading-4">¥30</span><span class="caption-5 muted">a month, from</span></p>
+              <a class="btn btn-sign button-sm" href="https://domain.ednovas.me/#/plans?cat=back" target="_blank" rel="noopener">Overseas plans<svg class="ic ic-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <p class="hero-proof caption-2 muted"><svg class="ic ic-md" aria-hidden="true"><use href="#i-shield"/></svg><span>Running for 5+ years</span></p>
+      </div>
+
+      <figure class="board" id="board" data-w="0,3,5" aria-label="Sample nodes">
+        <div class="board-top">
+          <div class="board-tabs" role="tablist" aria-label="Out of China or back to China">
+            <button class="caption-3" type="button" role="tab" id="bt-out" aria-controls="bp-out" aria-selected="true">Departures · Out</button>
+            <button class="caption-3" type="button" role="tab" id="bt-back" aria-controls="bp-back" aria-selected="false" tabindex="-1">Arrivals · Back</button>
+          </div>
+          <span class="board-clock mono caption-5" aria-hidden="true">Beijing <span data-clock>··:··</span></span>
+        </div>
+        <div class="b-cols caption-5" aria-hidden="true"><span>Destination</span><span>Code</span><span>Lowest rate</span></div>
+        <div class="b-grid" aria-hidden="true">
+          <div class="b-row"><span class="b-name">Hong Kong</span><span class="tiles"><span class="t">H</span><span class="t">K</span><span class="t">G</span></span><span class="tiles tiles-v"><span class="t"></span><span class="t">0</span><span class="t">.</span><span class="t">5</span><span class="t">X</span></span></div>
+          <div class="b-row"><span class="b-name">Japan</span><span class="tiles"><span class="t">J</span><span class="t">P</span><span class="t">N</span></span><span class="tiles tiles-v"><span class="t"></span><span class="t">0</span><span class="t">.</span><span class="t">5</span><span class="t">X</span></span></div>
+          <div class="b-row"><span class="b-name">Singapore</span><span class="tiles"><span class="t">S</span><span class="t">G</span><span class="t">P</span></span><span class="tiles tiles-v"><span class="t"></span><span class="t">0</span><span class="t">.</span><span class="t">5</span><span class="t">X</span></span></div>
+          <div class="b-row"><span class="b-name">Taiwan</span><span class="tiles"><span class="t">T</span><span class="t">W</span><span class="t">N</span></span><span class="tiles tiles-v"><span class="t"></span><span class="t">0</span><span class="t">.</span><span class="t">5</span><span class="t">X</span></span></div>
+          <div class="b-row"><span class="b-name">US</span><span class="tiles"><span class="t">U</span><span class="t">S</span><span class="t">A</span></span><span class="tiles tiles-v"><span class="t"></span><span class="t">0</span><span class="t">.</span><span class="t">1</span><span class="t">X</span></span></div>
+          <div class="b-row"><span class="b-name">UK</span><span class="tiles"><span class="t">G</span><span class="t">B</span><span class="t">R</span></span><span class="tiles tiles-v"><span class="t"></span><span class="t">0</span><span class="t">.</span><span class="t">1</span><span class="t">X</span></span></div>
+          <div class="b-row"><span class="b-name">Russia</span><span class="tiles"><span class="t">R</span><span class="t">U</span><span class="t">S</span></span><span class="tiles tiles-v"><span class="t"></span><span class="t">0</span><span class="t">.</span><span class="t">1</span><span class="t">X</span></span></div>
+        </div>
+        <div class="b-panel" id="bp-out" role="tabpanel" aria-labelledby="bt-out" data-cols="Destination|Code|Lowest rate">
+          <ul class="sr"><li data-c="Hong Kong|HKG|0.5X">Hong Kong, lowest 0.5x</li><li data-c="Japan|JPN|0.5X">Japan, lowest 0.5x</li><li data-c="Singapore|SGP|0.5X">Singapore, lowest 0.5x</li><li data-c="Taiwan|TWN|0.5X">Taiwan, lowest 0.5x</li><li data-c="US|USA|0.1X">United States, lowest 0.1x</li><li data-c="UK|GBR|0.1X">United Kingdom, lowest 0.1x</li><li data-c="Russia|RUS|0.1X">Russia, lowest 0.1x</li></ul>
+          <p class="b-note caption-5">The cheapest node per region on full plans. At 0.1x, 10 GB of use counts as 1 GB.</p>
+        </div>
+        <div class="b-panel" id="bp-back" role="tabpanel" aria-labelledby="bt-back" data-cols="From|Code|To China" hidden>
+          <ul class="sr"><li data-c="Hong Kong|HKG|8ms">Hong Kong, 8 ms</li><li data-c="Taiwan|TWN|31ms">Taiwan, 31 ms</li><li data-c="Singapore|SGP|42ms">Singapore, 42 ms</li><li data-c="Japan|JPN|60ms">Japan, 60 ms</li><li data-c="Korea|KOR|65ms">Korea, 65 ms</li><li data-c="W. Canada|CAN|151ms">Western Canada, 151 ms</li><li data-c="Europe|EUR|163ms">Europe, 163 ms</li></ul>
+          <p class="b-note caption-5">Home broadband round trips to our servers in China, measured Dec 18 at noon Beijing time.</p>
+        </div>
+      </figure>
+    </div>
+  </header>
+
+  <section class="section" id="out" aria-labelledby="out-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label caption-3 mono"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-takeoff"/></svg>DEPARTURES · OUT OF CHINA</p>
+        <h2 class="heading-3" id="out-t"><span class="ln">Six kinds of relay lines,</span><span class="ln">90+ countries and regions</span></h2>
+        <p class="body-3 muted">Traffic from China plans leaves through six kinds of relay lines. If one line has trouble, the others keep working.</p>
+      </div>
+      <ol class="gates reveal" aria-label="Relay lines">
+        <li><span class="gate-no mono caption-3">01</span><span class="title-3">AWS</span></li>
+        <li><span class="gate-no mono caption-3">02</span><span class="title-3">Azure</span></li>
+        <li><span class="gate-no mono caption-3">03</span><span class="title-3">GCP</span></li>
+        <li><span class="gate-no mono caption-3">04</span><span class="title-3">Guangzhou to Hong Kong IEPL</span></li>
+        <li><span class="gate-no mono caption-3">05</span><span class="title-3">IX private line</span></li>
+        <li><span class="gate-no mono caption-3">06</span><span class="title-3">Hong Kong BGP</span></li>
+      </ol>
+      <ul class="points reveal">
+        <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-game"/></svg><div><h3 class="title-3">Nearby nodes work for gaming</h3><p class="body-6 muted">Hong Kong, Taiwan and Japan are close to mainland China, so latency is low enough for games.</p></div></li>
+        <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-ai"/></svg><div><h3 class="title-3">AI and streaming</h3><p class="body-6 muted">ChatGPT, Claude and Gemini work, and so do Netflix and Disney+.</p></div></li>
+        <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-bolt"/></svg><div><h3 class="title-3">0.1x nodes</h3><p class="body-6 muted">The US, the UK and Russia have 0.1x nodes, where 10 GB of use counts as 1 GB. On them a 100 GB plan stretches to 1,000 GB.</p></div></li>
+        <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-globe"/></svg><div><h3 class="title-3">Two node ranges</h3><p class="body-6 muted">Popular region plans cover about a dozen places, including Hong Kong, Japan, Singapore, Taiwan, the US and Korea. Full plans cover 90+ countries and regions.</p></div></li>
+      </ul>
+      <p class="more caption-2 reveal"><a class="link" href="https://view.ednovas.xyz" target="_blank" rel="noopener">All nodes on China plans<svg class="ic ic-sm" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="back" aria-labelledby="back-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label caption-3 mono"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-landing"/></svg>ARRIVALS · BACK TO CHINA</p>
+        <h2 class="heading-3" id="back-t"><span class="ln">Abroad, back to China</span><span class="ln">in under 70 ms from most of Asia</span></h2>
+        <p class="body-3 muted">Overseas plans include 37 China nodes, landing in Shanghai, Hangzhou, Shenzhen, Guangzhou, Heyuan and Shaoxing. Besides direct routes there are relays through Hong Kong and Europe, plus low latency lines for Asia Pacific and North America.</p>
+      </div>
+      <div class="back-grid">
+        <figure class="latency reveal">
+          <figcaption class="lat-head">
+            <span class="title-4">Round trip to China</span>
+            <span class="caption-5 faint">ms, lower is better</span>
+          </figcaption>
+          <ol class="lat-list">
+            <li class="lat is-asia"><span class="body-5">Hong Kong</span><span class="lat-v"><span class="mono title-3">8</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat is-asia"><span class="body-5">Taiwan</span><span class="lat-v"><span class="mono title-3">31</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat is-asia"><span class="body-5">Singapore</span><span class="lat-v"><span class="mono title-3">42</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat is-asia"><span class="body-5">Malaysia</span><span class="lat-v"><span class="mono title-3">48</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat is-asia"><span class="body-5">Japan</span><span class="lat-v"><span class="mono title-3">60</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat is-asia"><span class="body-5">Korea</span><span class="lat-v"><span class="mono title-3">65</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat"><span class="body-5">W. Canada</span><span class="lat-v"><span class="mono title-3">151</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat"><span class="body-5">Europe</span><span class="lat-v"><span class="mono title-3">163</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat"><span class="body-5">US West</span><span class="lat-v"><span class="mono title-3">164</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat"><span class="body-5">Australia</span><span class="lat-v"><span class="mono title-3">166</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat"><span class="body-5">E. Canada</span><span class="lat-v"><span class="mono title-3">202</span><span class="caption-5 faint">ms</span></span></li>
+            <li class="lat"><span class="body-5">US East</span><span class="lat-v"><span class="mono title-3">203</span><span class="caption-5 faint">ms</span></span></li>
+          </ol>
+          <p class="caption-5 faint lat-note">Median round trip from home broadband to our servers in China, measured Dec 18 at noon Beijing time. Evenings in China are usually slower.</p>
+        </figure>
+        <ul class="points points-1 reveal">
+          <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-film"/></svg><div><h3 class="title-3">Chinese video, music and apps</h3><p class="body-6 muted">Services that only work inside China open normally once you connect to a China node.</p></div></li>
+          <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-game"/></svg><div><h3 class="title-3">Games on Chinese servers</h3><p class="body-6 muted">From Asia it feels like being in China. From North America and Europe it is about 150 to 200 ms: fine for casual games, not for competitive shooters. League of Legends on Chinese servers connected reliably in our tests.</p></div></li>
+          <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-bolt"/></svg><div><h3 class="title-3">Most China nodes count at 1x</h3><p class="body-6 muted">The low latency lines and Shaoxing count at 5x (games barely use any data).</p></div></li>
+          <li><svg class="ic ic-sm" aria-hidden="true"><use href="#i-takeoff"/></svg><div><h3 class="title-3">Global nodes included</h3><p class="body-6 muted">Overseas plans also include every node outside China.</p></div></li>
+        </ul>
+      </div>
+      <p class="more caption-2 reveal"><a class="link" href="https://china-view.ednovas.xyz" target="_blank" rel="noopener">All nodes on overseas plans<svg class="ic ic-sm" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="section" id="map" aria-labelledby="map-t">
+    <div class="wrap">
+      <div class="map-frame reveal" data-map>
+        <div class="map-poster">
+          <div>
+            <p class="label caption-3 mono"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-map"/></svg>ROUTE MAP</p>
+            <h2 class="heading-5" id="map-t">Every country and region, and how many nodes it has</h2>
+            <p class="body-6 muted">Counted on overseas plans, China nodes included.</p>
+          </div>
+          <div class="map-act">
+            <button class="btn btn-sign button-md" type="button" data-map-load>Open the map here</button>
+            <a class="btn btn-ghost button-md" href="https://map.ednovas.xyz" target="_blank" rel="noopener">New tab<svg class="ic ic-sm" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tl" aria-label="Our promise">
+    <div class="wrap">
+      <p class="tl-text heading-2"><span class="ln"><span class="w">Node</span> <span class="w">down?</span></span><span class="ln"><span class="w">We</span> <span class="w">respond</span> <span class="w">and</span> <span class="w">deal</span> <span class="w">with</span> <span class="w">it</span> <span class="w hl">within&nbsp;12&nbsp;hours.</span></span></p>
+      <p class="tl-sub body-3 muted">Chat with us any time from the bottom right corner. Outages and line changes are posted in our Telegram channel.</p>
+    </div>
+  </section>
+
+  <section class="section" id="pricing" aria-labelledby="pricing-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label caption-3 mono"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-ticket"/></svg>FARES · PLANS</p>
+        <h2 class="heading-3" id="pricing-t">From ¥10 a month, no auto renewal</h2>
+        <p class="body-3 muted">Prices are in Chinese yuan (¥10 is about US$1.40) and the store page has the final word. There are no refunds, so try the ¥10 plan first.</p>
+      </div>
+
+      <div class="fares reveal">
+        <div class="seg" role="tablist" aria-label="Plan type">
+          <button class="button-sm" type="button" role="tab" id="ft-out" aria-controls="fp-out" aria-selected="true">China plans</button>
+          <button class="button-sm" type="button" role="tab" id="ft-back" aria-controls="fp-back" aria-selected="false" tabindex="-1">Overseas plans</button>
+        </div>
+
+        <div class="fare-panel" id="fp-out" role="tabpanel" aria-labelledby="ft-out" data-href="https://domain.ednovas.me/#/plans?cat=out">
+          <p class="fare-lead body-6 muted">For use inside mainland China. The store shows these plans by their Chinese names.</p>
+          <div class="fare-wrap">
+            <table class="fare">
+              <thead><tr><th scope="col">Plan</th><th scope="col">Data</th><th scope="col">Nodes</th><th scope="col" class="c-price">Price</th></tr></thead>
+              <tbody>
+              <tr><td class="c-name"><span class="title-3">窥</span> <span class="caption-5 faint">Kui</span><span class="fare-tag caption-4">Limited</span></td><td class="c-traffic body-6">25 GB a month</td><td class="c-nodes body-6 muted">Popular regions</td><td class="c-price"><span class="mono title-2">¥10</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">探囊</span> <span class="caption-5 faint">Tannang</span><span class="fare-tag caption-4">Limited</span></td><td class="c-traffic body-6">50 GB a month</td><td class="c-nodes body-6 muted">Popular regions</td><td class="c-price"><span class="mono title-2">¥18</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">轻风</span> <span class="caption-5 faint">Qingfeng</span></td><td class="c-traffic body-6">100 GB a month</td><td class="c-nodes body-6 muted">Popular regions</td><td class="c-price"><span class="mono title-2">¥30</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">寸丝</span> <span class="caption-5 faint">Cunsi</span></td><td class="c-traffic body-6">200 GB a month</td><td class="c-nodes body-6 muted">Popular regions</td><td class="c-price"><span class="mono title-2">¥54</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">权宜</span> <span class="caption-5 faint">Quanyi</span></td><td class="c-traffic body-6">200 GB a month</td><td class="c-nodes body-6 muted">All nodes</td><td class="c-price"><span class="mono title-2">¥58</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">鸿儒</span> <span class="caption-5 faint">Hongru</span></td><td class="c-traffic body-6">500 GB a month</td><td class="c-nodes body-6 muted">All nodes</td><td class="c-price"><span class="mono title-2">¥130</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">大雅</span> <span class="caption-5 faint">Daya</span></td><td class="c-traffic body-6">1000 GB a month</td><td class="c-nodes body-6 muted">All nodes</td><td class="c-price"><span class="mono title-2">¥250</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">管中窥天</span> <span class="caption-5 faint">Guanzhong Kuitian</span><span class="fare-tag caption-4">Limited</span></td><td class="c-traffic body-6">25 GB a month</td><td class="c-nodes body-6 muted">Popular regions</td><td class="c-price"><span class="mono title-2">¥80</span><span class="caption-5 faint">/yr</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">探囊取物</span> <span class="caption-5 faint">Tannang Quwu</span><span class="fare-tag caption-4">Limited</span></td><td class="c-traffic body-6">50 GB a month</td><td class="c-nodes body-6 muted">Popular regions</td><td class="c-price"><span class="mono title-2">¥150</span><span class="caption-5 faint">/yr</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">拮据</span> <span class="caption-5 faint">Jieju</span></td><td class="c-traffic body-6">200 GB for the year</td><td class="c-nodes body-6 muted">All nodes</td><td class="c-price"><span class="mono title-2">¥180</span><span class="caption-5 faint">/yr</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">锦衣</span> <span class="caption-5 faint">Jinyi</span></td><td class="c-traffic body-6">600 GB for the year</td><td class="c-nodes body-6 muted">All nodes</td><td class="c-price"><span class="mono title-2">¥500</span><span class="caption-5 faint">/yr</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="fare-panel" id="fp-back" role="tabpanel" aria-labelledby="ft-back" data-href="https://domain.ednovas.me/#/plans?cat=back" hidden>
+          <p class="fare-lead body-6 muted">For use outside mainland China: every global node plus 37 China nodes.</p>
+          <div class="fare-wrap">
+            <table class="fare">
+              <thead><tr><th scope="col">Plan</th><th scope="col">Data</th><th scope="col">Nodes</th><th scope="col" class="c-price">Price</th></tr></thead>
+              <tbody>
+              <tr><td class="c-name"><span class="title-3">200G Monthly</span></td><td class="c-traffic body-6">200 GB a month</td><td class="c-nodes body-6 muted">All nodes + China</td><td class="c-price"><span class="mono title-2">¥30</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">500G Monthly</span></td><td class="c-traffic body-6">500 GB a month</td><td class="c-nodes body-6 muted">All nodes + China</td><td class="c-price"><span class="mono title-2">¥75</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">800G Monthly</span></td><td class="c-traffic body-6">800 GB a month</td><td class="c-nodes body-6 muted">All nodes + China</td><td class="c-price"><span class="mono title-2">¥100</span><span class="caption-5 faint">/mo</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">200G One Year</span></td><td class="c-traffic body-6">200 GB for the year</td><td class="c-nodes body-6 muted">All nodes + China</td><td class="c-price"><span class="mono title-2">¥90</span><span class="caption-5 faint">/yr</span></td></tr>
+              <tr><td class="c-name"><span class="title-3">500G One Year</span></td><td class="c-traffic body-6">500 GB for the year</td><td class="c-nodes body-6 muted">All nodes + China</td><td class="c-price"><span class="mono title-2">¥219</span><span class="caption-5 faint">/yr</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="fare-foot">
+          <div class="custom">
+            <h3 class="title-3">Custom dedicated nodes (玲珑)</h3>
+            <p class="body-6 muted">TikTok operations, a dedicated IP for Netflix or ChatGPT, Taiwan residential IPs, or a China node of your own. The price covers the server, setup and upkeep; a dedicated China node usually starts at a few hundred yuan a month.</p>
+            <a class="link caption-2" href="https://t.me/ednovas" target="_blank" rel="noopener"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-tg"/></svg>Ask @ednovas on Telegram</a>
+          </div>
+          <ul class="deals">
+            <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-tag"/></svg><p class="body-6"><span class="muted">Code</span> <b class="code mono">EdNovas云</b> <span class="muted">takes 10% off, once per account.</span></p></li>
+            <li><svg class="ic ic-md" aria-hidden="true"><use href="#i-grad"/></svg><p class="body-6 muted">Students can get a 40% off code with a school email and a class timetable. Ask support.</p></li>
+          </ul>
+        </div>
+        <a class="btn btn-sign button-md fare-cta" data-fare-cta href="https://domain.ednovas.me/#/plans?cat=out" target="_blank" rel="noopener">Go to the store<svg class="ic ic-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="perks" aria-labelledby="perks-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label caption-3 mono"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-lounge"/></svg>LOUNGE · PERKS</p>
+        <h2 class="heading-3" id="perks-t">Extras that come with a plan</h2>
+        <p class="body-3 muted">Find them under “Member perks” on the dashboard.</p>
+      </div>
+      <ul class="perks reveal">
+        <li>
+          <span class="perk-ic"><svg class="ic ic-md" aria-hidden="true"><use href="#i-film"/></svg></span>
+          <div><h3 class="title-3">Video site <a class="perk-link caption-2" href="https://e.show" target="_blank" rel="noopener">e.show<svg class="ic ic-sm" aria-hidden="true"><use href="#i-out"/></svg></a></h3><p class="body-6 muted">Chinese movies and series, some in 4K. Log in with your EdNovas account.</p></div>
+          <span class="perk-tag caption-4">Your account works</span>
+        </li>
+        <li>
+          <span class="perk-ic"><svg class="ic ic-md" aria-hidden="true"><use href="#i-gift"/></svg></span>
+          <div><h3 class="title-3">Referral rewards</h3><p class="body-6 muted">When friends sign up with your invite link and buy a plan, you earn a share. Rates and payouts are under “My invites”; to become a reseller, message @ednovas.</p></div>
+          <span class="perk-tag caption-4">Everyone</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="help" aria-labelledby="help-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label caption-3 mono"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-help"/></svg>HELP DESK · SUPPORT</p>
+        <h2 class="heading-3" id="help-t">Questions? Here is where to ask</h2>
+        <p class="body-3 muted">Chat with us any time from the bottom right corner; common questions usually get an answer right away. Anything that needs a person gets a response within 12 hours.</p>
+      </div>
+      <div class="help-grid solo">
+        <ul class="contacts reveal">
+          <li><a href="https://t.me/ednovas" data-open-chat target="_blank" rel="noopener"><svg class="ic ic-md" aria-hidden="true"><use href="#i-chat"/></svg><span><span class="title-4">Live chat</span><span class="caption-5 faint">Bottom right corner, or click here</span></span><svg class="ic ic-sm go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="https://t.me/ednovas" target="_blank" rel="noopener"><svg class="ic ic-md" aria-hidden="true"><use href="#i-tg"/></svg><span><span class="title-4">Telegram support</span><span class="caption-5 faint">@ednovas</span></span><svg class="ic ic-sm go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="mailto:ednovas@ednovas.tech"><svg class="ic ic-md" aria-hidden="true"><use href="#i-mail"/></svg><span><span class="title-4">Email</span><span class="caption-5 faint">ednovas@ednovas.tech</span></span><svg class="ic ic-sm go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="https://t.me/ednovasyun1" target="_blank" rel="noopener"><svg class="ic ic-md" aria-hidden="true"><use href="#i-tg"/></svg><span><span class="title-4">Telegram channel</span><span class="caption-5 faint">@ednovasyun1, outages and discount codes</span></span><svg class="ic ic-sm go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="https://t.me/ednovasyun" target="_blank" rel="noopener"><svg class="ic ic-md" aria-hidden="true"><use href="#i-tg"/></svg><span><span class="title-4">User group</span><span class="caption-5 faint">@ednovasyun, mostly in Chinese</span></span><svg class="ic ic-sm go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="https://discord.gg/4Ewb74X3as" target="_blank" rel="noopener"><svg class="ic ic-md" aria-hidden="true"><use href="#i-dc"/></svg><span><span class="title-4">Discord</span><span class="caption-5 faint">Community</span></span><svg class="ic ic-sm go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label caption-3 mono"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-faq"/></svg>FAQ</p>
+        <h2 class="heading-3" id="faq-t">Common questions</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary class="title-3">Is this a VPN?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">Close enough. Technically it is a proxy service, the kind Chinese users call a 机场 (“airport”). You import a subscription into our app and pick a node. Unlike a typical VPN it can split traffic by rules: Chinese sites go direct and everything else goes through the node, which is faster and uses less of your data.</p></details>
+        <details><summary class="title-3">Which plan should I buy?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">If you are in mainland China, buy a China plan (the ones with Chinese names). Anywhere else, buy an overseas plan (English names), which also includes the China nodes. China plans only work inside mainland China, and overseas plans only work outside it.</p></details>
+        <details><summary class="title-3">What do 0.5x and 3x mean?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">The number in front of a node name is how fast it uses up your data, not how fast it is. On a 0.5x node, 10 GB of use counts as 5 GB. On a 3x node it counts as 30 GB.</p></details>
+        <details><summary class="title-3">Which devices are supported?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">Our app runs on Windows, macOS, Linux, Android, iOS and HarmonyOS, and routers running OpenWrt work too. The download page has a guide for each. Up to 5 devices can be online at the same time.</p></details>
+        <details><summary class="title-3">Is the dashboard in English?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">Yes, it can switch to English. China plan names stay in Chinese, so match them by price with the table on this page.</p></details>
+        <details><summary class="title-3">Can I get a refund?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">No, so start with the ¥10 plan. If a payment did not go through or an order looks wrong, send your account email, the order number and a payment screenshot to support.</p></details>
+        <details><summary class="title-3">Can I play games on Chinese servers from abroad?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">From Asia, yes: Hong Kong, Taiwan, Singapore, Japan and Korea all reach China in under 70 ms. From North America and Europe it is about 150 to 200 ms, which is fine for casual games but not for competitive shooters. These numbers are from Dec 18 at noon Beijing time; evenings in China are slower.</p></details>
+        <details><summary class="title-3">Do you keep logs?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">Yes. Nodes record which domains each account visits and keep that for 30 days, for handling abuse reports. Signing up only needs an email address.</p></details>
+        <details><summary class="title-3">What gets an account banned?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">BitTorrent, visiting cult websites, port scanning, password cracking, attacking others, and posting your subscription link in groups, channels, forums or code repositories. Banned accounts are not refunded.</p></details>
+        <details><summary class="title-3">The site will not load. What now?<svg class="ic ic-sm" aria-hidden="true"><use href="#i-caret"/></svg></summary><p class="a body-6 muted">Turn off any proxy and try on mobile data in your phone&#x27;s browser. If it still fails, ask @ednovas on Telegram for the current address.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section final" aria-labelledby="final-t">
+    <div class="wrap">
+      <div class="final-box reveal">
+        <h2 class="heading-3" id="final-t">Try a month for ¥10</h2>
+        <p class="body-3 muted"><span class="ln">窥 (Kui) gives 25 GB a month on popular regions, with no auto renewal.</span><span class="ln">Outside China? Overseas plans start at ¥30 a month.</span></p>
+        <div class="final-cta">
+          <a class="btn btn-sign button-md cta-out" href="https://domain.ednovas.me/#/plans?cat=out" target="_blank" rel="noopener">See China plans<svg class="ic ic-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-sign button-md cta-back" href="https://domain.ednovas.me/#/plans?cat=back" target="_blank" rel="noopener">See overseas plans<svg class="ic ic-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-main">
+      <div class="foot-brand">
+        <a class="brand" href="#top"><svg class="logo" aria-hidden="true"><use href="#i-logo"/></svg><span class="title-3">EdNovas Cloud</span></a>
+        <p class="body-6 muted">Probably the best VPN for China</p>
+      </div>
+      <nav class="foot-cols" aria-label="Footer">
+        <div>
+          <h2 class="caption-3 faint">Nodes</h2>
+          <a class="body-6" href="#out">Out of China</a>
+          <a class="body-6" href="#back">Back to China</a>
+          <a class="body-6" href="https://map.ednovas.xyz" target="_blank" rel="noopener">Node map</a>
+          <a class="body-6" href="https://view.ednovas.xyz" target="_blank" rel="noopener">China plan nodes</a>
+          <a class="body-6" href="https://china-view.ednovas.xyz" target="_blank" rel="noopener">Overseas plan nodes</a>
+        </div>
+        <div>
+          <h2 class="caption-3 faint">Help</h2>
+          <a class="body-6" href="https://download.ednovas.org" target="_blank" rel="noopener">Download the app</a>
+          <a class="body-6" href="https://help.ednovas.me/ke-hu-duan-shi-yong-shuo-ming-1/hui-guo-ruan-lu-you-she-zhi-jiao-cheng" target="_blank" rel="noopener">Router guide (Chinese)</a>
+          <a class="body-6" href="https://help.ednovas.me" target="_blank" rel="noopener">Terms (Chinese)</a>
+          <a class="body-6" href="https://privacy.ednovas.me" target="_blank" rel="noopener">Privacy</a>
+        </div>
+        <div>
+          <h2 class="caption-3 faint">Community</h2>
+          <a class="body-6" href="https://t.me/ednovasyun" target="_blank" rel="noopener">Telegram group</a>
+          <a class="body-6" href="https://t.me/ednovasyun1" target="_blank" rel="noopener">Telegram channel</a>
+          <a class="body-6" href="https://discord.gg/4Ewb74X3as" target="_blank" rel="noopener">Discord</a>
+          <a class="body-6" href="mailto:ednovas@ednovas.tech">Email</a>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-bottom caption-5 faint">
+      <p>© 2021–2026 EdNovas Cloud · <a href="/" hreflang="zh-CN" lang="zh-CN">中文</a></p>
+      <p class="mono">EdNovas is the best!</p>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/assets/main.js?v=4" defer></script>
+</body>
+</html>

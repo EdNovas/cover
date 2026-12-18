@@ -95,7 +95,8 @@
     var rows = $$('.b-row', board);
     var heads = $$('.b-cols span', board);
     var clock = $('[data-clock]', board);
-    var W = [3, 3, 5];
+    // 每列几块翻牌：中文版 3,3,5；英文版第一列是文字地名，写成 0,3,5
+    var W = (board.getAttribute('data-w') || '3,3,5').split(',').map(Number);
     var sets = {};
     $$('.b-panel', board).forEach(function (p) {
       sets[p.id] = {
@@ -115,7 +116,13 @@
         while (a.length < n) right ? a.unshift(' ') : a.push(' ');
         return a.slice(0, n);
       }
-      return pad(r[0], W[0]).concat(pad(r[1], W[1]), pad(r[2], W[2], true));
+      return (W[0] ? pad(r[0], W[0]) : []).concat(pad(r[1], W[1]), pad(r[2], W[2], true));
+    }
+    function setName(row, text, animate) {
+      var el = $('.b-name', row);
+      if (!el || el.textContent === text) return;
+      el.textContent = text;
+      if (animate && !reduce && el.animate) el.animate([{ opacity: 0, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }], { duration: 400, easing: EASE });
     }
     function rnd(pool) { return pool[Math.floor(Math.random() * pool.length)]; }
     function setText(t, ch) { t.textContent = ch === ' ' ? '' : ch; }
@@ -168,6 +175,7 @@
       heads.forEach(function (h, i) { h.textContent = set.cols[i] || ''; });
       rows.forEach(function (row, ri) {
         var target = cells(set.rows[ri] || ['', '', '']);
+        setName(row, (set.rows[ri] || [''])[0], animate);
         $$('.t', row).forEach(function (t, ci) {
           if (!animate) { setText(t, target[ci]); return; }
           var ch = target[ci];
