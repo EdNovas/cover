@@ -6,17 +6,19 @@
 
 ## 出国（人在中国大陆）
 
-- 节点覆盖 90 多个国家和地区，经 AWS、Azure、GCP、广港 IEPL、IX 专线、香港 BGP 六类线路中转。
+- 节点覆盖 200 多个国家和地区，经 AWS、Azure、GCP、广港 IEPL、IX 专线、香港 BGP 六类线路中转。
+- 其中 100 多个冷门地区按 5 倍扣流量，用的是广播 IP，不是当地家宽，不保证解锁当地流媒体。常用地区套餐不含这些地区。
 - 美国、英国、俄罗斯等地有 0.1 倍节点，用 10G 流量只扣 1G。
 - 香港、台湾、日本等近距离节点延迟低，可以打游戏。
 - ChatGPT、Claude、Gemini 等 AI 平台可以用，Netflix、Disney+ 可以看。
 
 ## 回国（人在海外）
 
-- 海外套餐带 37 个回国节点，落地在上海、杭州、深圳、广州、河源和绍兴；除了直连，还有香港中转、欧洲中转，以及亚太和北美的低延迟专线。
+- 海外套餐带近 40 个回国节点，落地在上海、杭州、深圳、广州、河源和绍兴；除了直连，还有香港中转、欧洲中转，以及亚太和北美的低延迟专线。
 - 当地家宽测点连到国内落地机的往返中位数（2026 年 12 月 18 日，北京时间中午实测，晚高峰会高一些）：香港 8 ms，台湾 31 ms，新加坡 42 ms，马来西亚 48 ms，日本 60 ms，韩国 65 ms，加拿大西部 151 ms，欧洲 163 ms，美国西部 164 ms，澳洲 166 ms，加拿大东部 202 ms，美国东部 203 ms。
 - 在亚洲可以打国服游戏；北美和欧洲适合休闲游戏，竞技射击不推荐。
-- 回国节点大多按 1 倍扣流量，低延迟专线和绍兴按 5 倍。海外套餐同样包含全部出国节点。
+- 回国节点大多按 1 倍扣流量，低延迟中转按 2 倍，低延迟专线和绍兴按 5 倍。海外套餐同样包含全部出国节点。
+- 另有一个 0.5 倍的“中国 广播”节点，能看腾讯视频、爱奇艺，也能上谷歌和 YouTube；服务器在美国，适合北美用户。
 
 ## 套餐（价格以购买页为准）
 
@@ -34,7 +36,7 @@
 ## 客服和规则
 
 - 网页右下角有在线客服；需要人工处理的，12 小时内响应和处理。
-- 官方客户端支持 Windows、macOS、Linux、Android、iOS 和鸿蒙，软路由（OpenWrt）也能用。一个账号最多 5 台设备同时使用。
+- 官方客户端支持 Windows、macOS、Linux、Android、iOS、鸿蒙和电视（Android TV、Apple TV），软路由（OpenWrt）、飞牛 NAS 和 Linux 服务器也能用。鸿蒙版要先用自己的华为账号签名。一个账号最多 5 台设备同时使用。
 - 不支持退款。一个账号同时只能有一个套餐，买别的套餐会立刻覆盖现在的。
 - 国内套餐只能在中国大陆用，海外套餐只能在大陆以外用。
 - 禁止 BT 下载、扫描端口、爆破密码、攻击他人，禁止分享订阅链接，违者封号不退款。
@@ -42,7 +44,7 @@
 
 ## In English
 
-EdNovas Cloud (EdNovas云) has run for 5+ years. It is a proxy service that works like a VPN, in both directions: people in mainland China use it to get past the Great Firewall (90+ countries and regions, six kinds of relay lines, 0.1x nodes in the US, UK and Russia), and people abroad use it to connect back to China (37 China nodes, under 70 ms from most of Asia, about 150 to 200 ms from North America and Europe). China plans start at ¥10 a month and overseas plans at ¥30 a month, with no auto renewal and no refunds. The dashboard can switch to English. English page: https://ednovas.me/en/
+EdNovas Cloud (EdNovas云) has run for 5+ years. It is a proxy service that works like a VPN, in both directions: people in mainland China use it to get past the Great Firewall (200+ countries and regions, six kinds of relay lines, 0.1x nodes in the US, UK and Russia), and people abroad use it to connect back to China (nearly 40 China nodes, under 70 ms from most of Asia, about 150 to 200 ms from North America and Europe). China plans start at ¥10 a month and overseas plans at ¥30 a month, with no auto renewal and no refunds. The dashboard can switch to English. English page: https://ednovas.me/en/
 
 ## 链接
 
